@@ -66,11 +66,12 @@
       "position": "PHP Developer",
       "url": "https://over.npo.nl/",
       "startDate": "2022-07-01",
-      "summary": "Back-end werkzaamheden aan applicaties van NPO Radio 1, 2, 4 en 5, NPO 3FM, FunX en NPO Luister.",
+      "summary": "Ontwikkeling en onderhoud van back-end microservices voor NPO Luister.",
       "highlights": [
-        "Ontwikkelen van een stemapplicatie voor toplijsten, zoals de Top 2000.",
-        "Vervangen van de koppeling voor actuele radioprogrammering op NPO-websites.",
-        "Herbouw van een dashboard voor dj's om luisteraars-berichten te ontvangen."
+        "Architectuur en implementatie schaalbare microservices binnen NPO Luister.",
+        "Ontwikkeling real-time stemapplicaties voor evenementen zoals Top 2000.",
+        "Modernisering legacy API-integraties voor programma-informatie NPO radio.",
+        "Herontwikkeling interactieve dashboards voor radio-dj's en productieteams."
       ]
     },
     {
