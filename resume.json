@@ -5,12 +5,9 @@
     "label": "Software Engineer",
     "image": "https://github.com/maartenpaauw.png?size=500",
     "email": "maarten@paauw.dev",
-    "phone": "+31 (0)6 578 37 765",
     "url": "https://maartenpaauw.com/",
     "summary": "Ik ben een ervaren **software engineer** met een sterke focus op **PHP** en het **Laravel** framework, ondersteund door meer dan een decennium aan professionele ervaring. Tijdens mijn carrière heb ik gewerkt aan uiteenlopende projecten, variërend van schaalbare microservices architectuur voor de **Nederlandse Publieke Omroep (NPO)** waar ik real-time stemapplicaties ontwikkelde voor grote evenementen zoals de Top 2000 en interactieve dashboards voor radio-dj's en productieteams, tot automatiseringsoplossingen voor de agrarische sector in samenwerking met **SWIS**. Daarnaast heb ik bij **Crony Robots** bijgedragen aan de ontwikkeling van innovatieve Laravel-gebaseerde applicaties die procesautomatisering mogelijk maken. Als zelfstandig ontwikkelaar heb ik succesvolle projecten en producten gelanceerd, zoals **Filament PHP plugins** en **Hybride.place**, een Slack-gebaseerde tool voor hybride werken. Mijn aanpak combineert technische expertise in high-traffic applicaties, probleemoplossend vermogen en een resultaatgerichte mentaliteit, wat mij in staat stelt schaalbare en betrouwbare oplossingen te bouwen. Met mijn diepgaande kennis van PHP en Laravel lever ik waardevolle bijdragen aan elk team of project.",
     "location": {
-      "address": "Kleyn Proffijtlaan 28",
-      "postalCode": "2343 KB",
       "city": "Oegstgeest",
       "countryCode": "NL",
       "region": "Zuid-Holland"
