@@ -1,12 +1,15 @@
+<a href="https://paauw.dev/">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maartenpaauw/maartenpaauw/main/assets/paauw-dev-dark.svg" />
+        <img alt="Paauw.dev" src="https://raw.githubusercontent.com/maartenpaauw/maartenpaauw/main/assets/paauw-dev.svg" height="36" />
+    </picture>
+</a>
+
 ## Hi, I'm Maarten 👋
 
 I'm a back-end software engineer from the Netherlands. I work mostly with PHP, Symfony and Laravel.
 
 At [NPO](https://over.npo.nl/), the Dutch public broadcaster, I'm rebuilding the back end of NPO Luister: microservices in PHP 8.6 with Symfony and Doctrine, running on AWS. Outside my day job I make my own software at [Paauw.dev](https://paauw.dev/).
-
-<a href="https://paauw.dev/">
-    <img alt="Paauw.dev: software worth showing off" src="https://paauw.dev/assets/og-en.png" width="600" />
-</a>
 
 ### What I make
 
@@ -22,10 +25,6 @@ At [NPO](https://over.npo.nl/), the Dutch public broadcaster, I'm rebuilding the
 - [Model States for Filament](https://paauw.dev/model-states-for-filament.html) lists and filters records by state, and moves them to the next one. Built on Spatie Laravel Model States.
 - [Pennant for Filament](https://paauw.dev/pennant-for-filament.html) manages your Laravel Pennant feature flags.
 
-**Open source**
-
-- [Laravel specification pattern](https://github.com/maartenpaauw/laravel-specification-pattern) filters collections using specifications.
-
 ### Get in touch
 
-[Resume (in Dutch)](https://maartenpaauw.com/) · [Email](mailto:maarten@paauw.dev) · [LinkedIn](https://www.linkedin.com/in/paauw/) · [X](https://x.com/maartenpaauw) · [Telegram](https://t.me/maartenpaauw) · [opendor.me](https://opendor.me/@maartenpaauw)
+[Resume (in Dutch)](https://maartenpaauw.com/) · [Email](mailto:maarten@paauw.dev) · [LinkedIn](https://www.linkedin.com/in/paauw/) · [X](https://x.com/maartenpaauw) · [Telegram](https://t.me/maartenpaauw)
