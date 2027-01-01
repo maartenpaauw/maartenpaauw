@@ -1,31 +1,30 @@
-## Hi there 👋
+<a href="https://paauw.dev/">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maartenpaauw/maartenpaauw/main/assets/paauw-dev-dark.svg" />
+        <img alt="Paauw.dev" src="https://raw.githubusercontent.com/maartenpaauw/maartenpaauw/main/assets/paauw-dev.svg" height="36" />
+    </picture>
+</a>
 
-> I'm a Software Engineer who works at the [NPO](https://over.npo.nl/).
+## Hi, I'm Maarten 👋
 
-### Current Side Project
+I'm a back-end software engineer from the Netherlands. I work mostly with PHP, Symfony and Laravel.
 
-[Model States for Filament](https://filamentphp.com/plugins/maartenpaauw-model-states), a powerful plug-in that
-seamlessly integrates model states and transitions into the [Filament UI](https://filamentphp.com). It
-supports [Spatie Laravel Model States](https://spatie.be/docs/laravel-model-states/v2/01-introduction) out-of-the-box,
-which makes transitioning, listing, and filtering states effortless tasks.
+At [NPO](https://over.npo.nl/), the Dutch public broadcaster, I'm rebuilding the back end of NPO Luister: microservices in PHP 8.6 with Symfony and Doctrine, running on AWS. Outside my day job I make my own software at [Paauw.dev](https://paauw.dev/).
 
-<p align="center">
-    <a href="https://filamentphp.com/plugins/maartenpaauw-model-states" target="_blank">
-        <img alt="Model States for Filament Plug-in" src="https://raw.githubusercontent.com/maartenpaauw/model-states-for-filament-docs/main/assets/images/model-states-for-filament-banner.jpg" />
-    </a>
-</p>
+### What I make
 
-### Other Projects
+**Apps**
 
-- [Pennant for Filament](https://filamentphp.com/plugins/maartenpaauw-pennant), a powerful package that seamlessly
-  integrates feature flags from Laravel Pennant.
-- [Hybride.place](https://hybride.place?ref=github), a Slack application to manage your office visits by checking in and seeing
-  which of your teammates are also planning to visit the office.
+- [Localpart](https://localpart.email/) gives every website its own email address, so you can find out who sold yours. A Safari extension for iPhone, iPad and Mac.
+- [Hybride.place](https://hybride.place/?ref=github) shows who is at the office and who works from home, right in Slack.
+- [Distancebook](https://distancebook.paauw.dev/en/) records your drives and has your Dutch mileage allowance ready at the end of the month. For iPhone.
+- [Wallscore](https://wallscore.paauw.dev/) keeps the score of the board game Azul. For iPhone and iPad.
 
-### Contact
+**Plugins for [Filament](https://filamentphp.com/)**
 
-- [LinkedIn](https://www.linkedin.com/in/paauw/)
-- [Opendor.me](https://opendor.me/@maartenpaauw)
-- [Stack Overflow](https://stackoverflow.com/users/2940668/maartenpaauw)
-- [Telegram](https://t.me/maartenpaauw)
-- [X](https://x.com/maartenpaauw)
+- [Model States for Filament](https://paauw.dev/model-states-for-filament.html) lists and filters records by state, and moves them to the next one. Built on Spatie Laravel Model States.
+- [Pennant for Filament](https://paauw.dev/pennant-for-filament.html) manages your Laravel Pennant feature flags.
+
+### Get in touch
+
+[Resume (in Dutch)](https://maartenpaauw.com/) · [Email](mailto:maarten@paauw.dev) · [LinkedIn](https://www.linkedin.com/in/paauw/) · [X](https://x.com/maartenpaauw) · [Telegram](https://t.me/maartenpaauw)
