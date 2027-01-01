@@ -6,7 +6,7 @@
     "image": "https://github.com/maartenpaauw.png?size=500",
     "email": "maarten@paauw.dev",
     "url": "https://maartenpaauw.com/",
-    "summary": "Ik ben een ervaren **software engineer** met een sterke focus op **PHP** en het **Laravel** framework, ondersteund door meer dan een decennium aan professionele ervaring. Tijdens mijn carrière heb ik gewerkt aan uiteenlopende projecten, variërend van schaalbare microservices architectuur voor de **Nederlandse Publieke Omroep (NPO)** waar ik real-time stemapplicaties ontwikkelde voor grote evenementen zoals de Top 2000 en interactieve dashboards voor radio-dj's en productieteams, tot automatiseringsoplossingen voor de agrarische sector in samenwerking met **SWIS**. Daarnaast heb ik bij **Crony Robots** bijgedragen aan de ontwikkeling van innovatieve Laravel-gebaseerde applicaties die procesautomatisering mogelijk maken. Als zelfstandig ontwikkelaar heb ik succesvolle projecten en producten gelanceerd, zoals **Filament PHP plugins** en **Hybride.place**, een Slack-gebaseerde tool voor hybride werken. Mijn aanpak combineert technische expertise in high-traffic applicaties, probleemoplossend vermogen en een resultaatgerichte mentaliteit, wat mij in staat stelt schaalbare en betrouwbare oplossingen te bouwen. Met mijn diepgaande kennis van PHP en Laravel lever ik waardevolle bijdragen aan elk team of project.",
+    "summary": "Ik ben een **software engineer** met meer dan tien jaar ervaring, gespecialiseerd in backendontwikkeling met **PHP**, **Symfony** en **Laravel**. Bij de **Nederlandse Publieke Omroep (NPO)** werk ik aan de herbouw van de backend van **NPO Luister**: schaalbare microservices in PHP 8.6 met Symfony en Doctrine, die draaien in AWS. Ook ontwikkelde ik er real-time stemapplicaties voor grote evenementen zoals de Top 2000 en interactieve dashboards voor radio-dj's en productieteams.\n\nMet mijn eigen bedrijf **Paauw.dev** ontwikkel en verkoop ik software: de apps **Localpart**, **Distancebook** en **Wallscore**, de Slack-applicatie **Hybride.place** en plugins voor **Filament**. Eerder werkte ik bij **Crony Robots** aan Laravel-applicaties die processen automatiseren, en bij **SWIS** aan applicaties voor de agrarische sector.",
     "location": {
       "city": "Oegstgeest",
       "countryCode": "NL",
@@ -29,11 +29,6 @@
         "url": "https://opendor.me/@maartenpaauw"
       },
       {
-        "network": "Stack Overflow",
-        "username": "maartenpaauw",
-        "url": "https://stackoverflow.com/users/2940668/maartenpaauw"
-      },
-      {
         "network": "Telegram",
         "username": "maartenpaauw",
         "url": "https://t.me/maartenpaauw"
@@ -53,7 +48,7 @@
       "position": "Software Engineer",
       "url": "https://paauw.dev",
       "startDate": "2025-01-01",
-      "summary": "Ontwikkeling en verkoop van Filament PHP plugins, Hybride.place en Marktmeester.app.",
+      "summary": "Ontwikkeling en verkoop van de apps Localpart, Distancebook en Wallscore, de Slack-applicatie Hybride.place en de Filament-plugins Model States en Pennant.",
       "highlights": []
     },
     {
@@ -63,7 +58,7 @@
       "position": "PHP Developer",
       "url": "https://over.npo.nl/",
       "startDate": "2022-07-01",
-      "summary": "Ontwikkeling en onderhoud van back-end microservices voor NPO Luister.",
+      "summary": "Herbouw van de backend van NPO Luister met PHP 8.6, Symfony en Doctrine, draaiend in AWS.",
       "highlights": [
         "Architectuur en implementatie schaalbare microservices binnen NPO Luister.",
         "Ontwikkeling real-time stemapplicaties voor evenementen zoals Top 2000.",
@@ -207,60 +202,6 @@
       "date": "2020-02-23",
       "url": "https://verifier.certificationforlaravel.org/142311f8-f00b-4242-bc99-c817609fb1b7",
       "issuer": "Laravel"
-    },
-    {
-      "name": "The Complete React Web Developer Course (with Redux)",
-      "date": "2019-01-29",
-      "url": "https://github.com/maartenpaauw/resume/raw/main/certificates/UC-KK22I7C8.pdf",
-      "issuer": "Udemy"
-    },
-    {
-      "name": "Learn what's new in PHP 7",
-      "date": "2018-09-13",
-      "url": "https://github.com/maartenpaauw/resume/raw/main/certificates/UC-6BQJ0F9Y.pdf",
-      "issuer": "Udemy"
-    },
-    {
-      "name": "Essentials in JavaScript ES6",
-      "date": "2018-01-12",
-      "url": "https://github.com/maartenpaauw/resume/raw/main/certificates/UC-E5CQ0XC0.pdf",
-      "issuer": "Udemy"
-    },
-    {
-      "name": "Regex Academy: An Introduction To Text Parsing Sorcery",
-      "date": "2017-12-31",
-      "url": "https://github.com/maartenpaauw/resume/raw/main/certificates/UC-5OKCFMFF.pdf",
-      "issuer": "Udemy"
-    },
-    {
-      "name": "The Complete Node.js Developer Course",
-      "date": "2017-08-05",
-      "url": "https://github.com/maartenpaauw/resume/raw/main/certificates/UC-FHAK48RX.pdf",
-      "issuer": "Udemy"
-    },
-    {
-      "name": "Vue JS 2 - The Complete Guide",
-      "date": "2017-06-07",
-      "url": "https://github.com/maartenpaauw/resume/raw/main/certificates/UC-ZABTRLUO.pdf",
-      "issuer": "Udemy"
-    },
-    {
-      "name": "Vue JS - Mastering Web Apps",
-      "date": "2017-05-12",
-      "url": "https://github.com/maartenpaauw/resume/raw/main/certificates/UC-HO61683N.pdf",
-      "issuer": "Udemy"
-    },
-    {
-      "name": "Microsoft Certified Professional",
-      "date": "2014-07-01",
-      "url": "https://github.com/maartenpaauw/resume/raw/main/certificates/E867-7660.pdf",
-      "issuer": "Microsoft"
-    },
-    {
-      "name": "Microsoft Technology Associate: Web Development Fundamentals",
-      "date": "2014-07-01",
-      "url": "https://github.com/maartenpaauw/resume/raw/main/certificates/E867-7659.pdf",
-      "issuer": "Microsoft"
     }
   ],
   "publications": [],
@@ -269,29 +210,28 @@
       "name": "Development",
       "level": "Master",
       "keywords": [
-        "CSS3",
-        "Cypress",
+        "PHP 8.6",
+        "Microservices",
+        "AWS",
         "Docker",
-        "Git",
-        "GitHub",
-        "HTML5",
-        "Javascript",
-        "Jest",
         "MySQL",
         "Nginx",
-        "Node.js",
-        "PHP",
-        "SCSS",
-        "Selenium",
-        "Typescript"
+        "Git",
+        "GitHub",
+        "JavaScript",
+        "TypeScript",
+        "HTML",
+        "CSS"
       ]
     },
     {
       "name": "Frameworks",
       "level": "Master",
       "keywords": [
+        "Symfony",
+        "Doctrine",
         "Laravel",
-        "Vue.js"
+        "Filament"
       ]
     },
     {
@@ -356,6 +296,55 @@
   ],
   "references": [],
   "projects": [
+    {
+      "name": "Distancebook",
+      "description": "iPhone-app die ritten vanzelf vastlegt en de kilometervergoeding berekent.",
+      "highlights": [],
+      "keywords": [
+        "iOS"
+      ],
+      "startDate": "2027-01-01",
+      "url": "https://distancebook.paauw.dev",
+      "roles": [
+        "Developer"
+      ],
+      "entity": "Personal",
+      "type": "App"
+    },
+    {
+      "name": "Wallscore",
+      "description": "App voor iPhone en iPad die de score van het bordspel Azul bijhoudt.",
+      "highlights": [],
+      "keywords": [
+        "iOS",
+        "iPadOS"
+      ],
+      "startDate": "2026-12-31",
+      "url": "https://wallscore.paauw.dev",
+      "roles": [
+        "Developer"
+      ],
+      "entity": "Personal",
+      "type": "App"
+    },
+    {
+      "name": "Localpart",
+      "description": "Safari-extensie voor iPhone, iPad en Mac die elke website een eigen e-mailadres geeft.",
+      "highlights": [],
+      "keywords": [
+        "iOS",
+        "iPadOS",
+        "macOS",
+        "Safari"
+      ],
+      "startDate": "2026-12-11",
+      "url": "https://localpart.email",
+      "roles": [
+        "Developer"
+      ],
+      "entity": "Personal",
+      "type": "App"
+    },
     {
       "name": "Model States for Filament",
       "description": "Integreer model statussen en overgangen in Filament PHP.",
@@ -456,46 +445,11 @@
       ],
       "entity": "Personal",
       "type": "Package"
-    },
-    {
-      "name": "Laravel Charts.css",
-      "description": "Laravel component voor het maken van grafieken op basis van CSS.",
-      "highlights": [
-        "Vermelding in de wekelijkse Laravel nieuwsbrief."
-      ],
-      "keywords": [
-        "Laravel",
-        "PHP"
-      ],
-      "startDate": "2021-05-28",
-      "endDate": "2024-02-01",
-      "url": "https://github.com/maartenpaauw/laravel-charts-css",
-      "roles": [
-        "Developer"
-      ],
-      "entity": "Personal",
-      "type": "Package"
-    },
-    {
-      "name": "Laravel Undraw components",
-      "description": "Laravel Blade componenten voor Undraw illustraties.",
-      "highlights": [],
-      "keywords": [
-        "Laravel",
-        "PHP"
-      ],
-      "startDate": "2020-05-11",
-      "url": "https://github.com/maartenpaauw/undraw",
-      "roles": [
-        "Developer"
-      ],
-      "entity": "Personal",
-      "type": "Package"
     }
   ],
   "meta": {
     "canonical": "https://raw.githubusercontent.com/maartenpaauw/resume/main/resume.json",
-    "version": "v1.7.2",
-    "lastModified": "2025-01-28T14:27:22"
+    "version": "v1.8.0",
+    "lastModified": "2027-01-01T20:45:00"
   }
 }
